@@ -42,13 +42,17 @@ const projects = [
     links: [['Live product', 'https://rr-livestream.vercel.app']],
   },
   {
-    name: 'Moji Chat',
-    category: 'Real-time Web Application',
-    type: 'Full-stack messaging',
-    status: 'WebSocket',
-    blurb: 'A full-stack chat experience for direct messages, group conversations, friend management, and profile updates.',
-    visual: 'Moji Chat',
-    links: [['View source', 'https://github.com/phuuthanh-dev/moji-chat']],
+    name: 'Fluxora',
+    category: 'Open-source Workflow Automation · Monorepo',
+    type: 'Visual automation platform',
+    status: 'Next.js · NestJS',
+    blurb: 'A self-hostable visual workflow platform for building connected automations with secure credentials, inspectable runs, retries, and worker-based execution.',
+    image: '/assets/fluxora-landing.png',
+    visual: 'Fluxora',
+    links: [
+      ['Live product', 'https://fluxora.io.vn/'],
+      ['Source', 'https://github.com/phuuthanh-dev/fluxora/'],
+    ],
   },
 ];
 
