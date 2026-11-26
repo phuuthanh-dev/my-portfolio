@@ -7,15 +7,16 @@ const heroPortrait = '/assets/hero-portrait-cutout.png';
 
 const projects = [
   {
-    name: 'eMotoRent',
-    category: 'Graduation Capstone · Web + Mobile',
-    type: 'Electric mobility platform',
-    status: 'Web · Mobile',
-    blurb: 'A full electric-motorbike rental platform that streamlines booking, fleet management, payments, and maintenance across web and mobile.',
-    visual: 'eMotoRent',
+    name: 'Interactive 3D Portfolio',
+    category: 'Interactive Portfolio · Web + 3D',
+    type: '3D portfolio and desktop experience',
+    status: 'React · Three.js · WebGL',
+    blurb: 'An interactive portfolio combining a Three.js scene with a retro desktop interface, adapted from an existing 3D portfolio and personalized to showcase my work.',
+    image: '/assets/portfolio-3d.png',
+    visual: 'Interactive 3D Portfolio',
     links: [
-      ['Live product', 'https://emrs-fe.vercel.app'],
-      ['Source', 'https://github.com/SEP490-eMotoRent'],
+      ['Live product', 'https://thanh-portfolio-3d-steel.vercel.app/'],
+      ['Source', 'https://github.com/phuuthanh-dev/portfolio-3d'],
     ],
   },
   {
